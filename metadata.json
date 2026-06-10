@@ -1,0 +1,6 @@
+{
+  "name": "សហគមន៍សន្សំប្រាក់",
+  "description": "ប្រព័ន្ធគ្រប់គ្រងការសន្សំ ខ្ចីប្រាក់ និងគណនាភាគលាភស្វ័យប្រវត្តសម្រាប់សហគមន៍",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
